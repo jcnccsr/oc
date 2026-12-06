@@ -4,10 +4,11 @@ import { useEffect, useState } from "react";
 import EventMessageComposer from "@/components/EventMessageComposer";
 import contents from "@/data/contents.json";
 import { getEventHref, messageTypes } from "@/utils/eventMessages";
+import { generatePlannerTasks } from "@/utils/plannerTasks";
 import styles from "./Calendar.module.css";
 
 const { weekdays, reminders, eventMessageTypes } = contents.calendar;
-const { statuses: taskStatuses, tasks } = contents.planner;
+const { statuses: taskStatuses, taskTemplates } = contents.planner;
 
 function dateKey(date) {
   const year = date.getFullYear();
@@ -261,6 +262,7 @@ export default function Calendar() {
     ...contents.events.map((event) => ({ ...event, resourceType: "event" })),
     ...contents.retreats.map((retreat) => ({ ...retreat, resourceType: "retreat" })),
   ];
+  const tasks = generatePlannerTasks(calendarEntries, taskTemplates);
   const itemsByDate = getCalendarItems(calendarEntries);
   const tasksByDate = new Map();
   tasks.forEach((task) => {

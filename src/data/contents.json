@@ -364,49 +364,58 @@
   },
   "events": [
     {
-      "name": "Morning Yoga Flow",
-      "date": "2026-11-03",
+      "name": "Radiance In Transition",
+      "date": "2026-12-12",
+      "location": "Studio",
+      "time": "10:15 AM",
+      "link": "radiance-in-transition",
+      "facilitator": "Nancy",
+      "eventType": "generalEvent"
+    },
+    {
+      "name": "New Moon Gathering: Conscious Movement & Dance",
+      "date": "2026-12-12",
+      "location": "Studio",
+      "time": "6:00 PM",
+      "link": "new-moon-gathering",
+      "facilitator": "Saoussan",
+      "eventType": "generalEvent"
+    },
+    {
+      "name": "Mindful Museum: Yoga Beneath the Dinosaurs",
+      "date": "2026-12-14",
       "location": "NHMAD",
-      "time": "8:00 AM",
-      "link": "morning-yoga-flow",
-      "facilitator": "Elena",
+      "time": "7:00 PM",
+      "link": "mindful-museum-yoga-beneath-the-dinosaurs-mixed",
+      "facilitator": "Sundar",
       "eventType": "nhmadMorningYoga"
     },
     {
-      "name": "New Moon | Conscious Movement & Dance",
-      "date": "2026-11-07",
-      "location": "Studio",
-      "time": "8:00 AM",
-      "link": "morning-yoga-flow",
-      "facilitator": "Saoussan & Sundar",
-      "eventType": "generalEvent"
-    },
-    {
-      "name": "Being A Man Today",
-      "date": "2026-11-14",
-      "location": "Studio",
-      "time": "12:00 PM",
-      "link": "being-a-man-today-a-one-day-experiential-workshop-for-men",
-      "facilitator": "Claudio & Sundar",
-      "eventType": "generalEvent"
-    },
-    {
-      "name": "Sacred Desert Cacao Ceremony",
-      "date": "2026-11-21",
-      "location": "Al Khatim Desert",
-      "time": "5:00 PM",
-      "link": "morning-yoga-flow",
-      "facilitator": "Sundar and Nacho",
-      "eventType": "generalEvent"
-    },
-    {
-      "name": "Sound Meditation Experience",
-      "date": "2026-11-24",
+      "name": "Mindful Museum: Sound Meditation Experience",
+      "date": "2026-12-22",
       "location": "NHMAD",
       "time": "7:00 PM",
-      "link": "sound-meditation-nhmad",
+      "link": "sound-meditation-experience",
       "facilitator": "Elena",
       "eventType": "nhmadSoundHealing"
+    },
+    {
+      "name": "Full Moon Cacao Ceremony",
+      "date": "2026-12-26",
+      "location": "Studio",
+      "time": "7:00 PM",
+      "link": "full-moon-cacao-ceremony",
+      "facilitator": "Sundar",
+      "eventType": "cacaoCeremony"
+    },
+    {
+      "name": "Conscious New Year's Eve in the Desert",
+      "date": "2026-12-31",
+      "location": "Studio",
+      "time": "7:00 PM",
+      "link": "conscious-new-years-eve-in-the-desert",
+      "facilitator": "Sundar",
+      "eventType": "generalEvent"
     }
   ],
   "retreats": [],
@@ -425,150 +434,38 @@
         "label": "Completed"
       }
     ],
-    "tasks": [
+    "taskTemplates": [
       {
-        "id": "cacao-announcement10",
-        "title": "Create the Announcement10",
-        "description": "Message and short video.",
-        "details": "Post on WhatsApp groups and Instagram story.",
-        "dueDate": "2026-11-12",
-        "dueTime": "12:00",
-        "status": "completed"
+        "key": "announcement10",
+        "daysBefore": 10,
+        "title": "Prepare a 10-day announcement for {{eventName}}",
+        "description": "Create an announcement and short video.",
+        "details": "Share on WhatsApp groups and Instagram story.",
+        "dueTime": "12:00"
       },
       {
-        "id": "cacao-announcement2",
-        "title": "2 Days Before Announcement for Sacred Desert Cacao Ceremony",
-        "description": "Compose a message to remind about the event.",
-        "details": "Include a short video and the URL for registration and event details.",
-        "dueDate": "2026-11-19",
-        "dueTime": "15:00",
-        "status": "in-progress"
+        "key": "announcement2",
+        "daysBefore": 2,
+        "title": "Prepare a 2-day reminder for {{eventName}}",
+        "description": "Compose a message to remind people about the event.",
+        "details": "Include the URL for registration and event details.",
+        "dueTime": "12:00"
       },
       {
-        "id": "cacao-personalinvitation",
-        "title": "Create a Personal Invitation",
+        "key": "personalInvitation",
+        "daysBefore": 9,
+        "title": "Send personal invitations for {{eventName}}",
         "description": "Compose a personalized invitation for each person.",
-        "details": "Personal invitation for Sacred Desert Cacao Ceremony to 30 people max.",
-        "dueDate": "2026-11-17",
-        "dueTime": "12:30",
-        "status": "completed"
+        "details": "Include the URL for registration and event details.",
+        "dueTime": "12:00"
       },
       {
-        "id": "cacao-personalmessage",
-        "title": "Create a Personal Message",
-        "description": "Send a personal message to each attendee.",
-        "details": "Personal message for Sacred Desert Cacao Ceremony for those who registered.",
-        "dueDate": "2026-11-20",
-        "dueTime": "09:00",
-        "status": "todo"
-      },
-      {
-        "id": "cacao-postmessage",
-        "title": "Create a Post-event Message",
-        "description": "Send a message to attendees after the event.",
-        "details": "Share highlights and thank you messages for Sacred Desert Cacao Ceremony.",
-        "dueDate": "2026-11-22",
-        "dueTime": "09:00",
-        "status": "todo"
-      },
-      {
-        "id": "cacao-carpooling",
-        "title": "Organize Carpooling for Sacred Desert Cacao Ceremony",
-        "description": "Coordinate transportation for attendees.",
-        "details": "Arrange rideshare options for the Sacred Desert Cacao Ceremony.",
-        "dueDate": "2026-11-18",
-        "dueTime": "09:00",
-        "status": "in-progress"
-      },
-      {
-        "id": "being-announcement10",
-        "title": "Create an Announcement for Being a Man event",
-        "description": "Upload a video and photos of the event.",
-        "details": "Video and photos of the Being a Man event.",
-        "dueDate": "2026-11-09",
-        "dueTime": "12:00",
-        "status": "completed"
-      },
-      {
-        "id": "being-announcement2",
-        "title": "Create an urgent announcement for Being a Man event",
-        "description": "Upload a video and photos of the event.",
-        "details": "A Whatsapp message to remind about the event.",
-        "dueDate": "2026-11-12",
-        "dueTime": "12:00",
-        "status": "completed"
-      },
-      {
-        "id": "being-personalinvitation",
-        "title": "Create a Personal Invitation for Being a Man event",
-        "description": "Compose a personalized invitation for each person.",
-        "details": "Use the template provided.",
-        "dueDate": "2026-11-09",
-        "dueTime": "12:00",
-        "status": "completed"
-      },
-      {
-        "id": "being-personalmessage",
-        "title": "Create a Personal Message for Being a Man event",
-        "description": "Compose a personalized message for each person.",
-        "details": "Use the template provided.",
-        "dueDate": "2026-11-13",
-        "dueTime": "12:00",
-        "status": "completed"
-      },
-      {
-        "id": "being-posteevent",
-        "title": "Create Post-event Video",
-        "description": "Upload a video and photos of the last event.",
-        "details": "Video and photos of the Being a Man event.",
-        "dueDate": "2026-11-15",
-        "dueTime": "12:00",
-        "status": "completed"
-      },
-      {
-        "id": "sound-announcement10",
-        "title": "Send event reminder about Sound Meditation Experience",
-        "description": "Share the event reminder with registered guests.",
-        "details": "Compose a message to announce the event.",
-        "dueDate": "2026-11-14",
-        "dueTime": "10:00",
-        "status": "completed"
-      },
-      {
-        "id": "sound-announcement2",
-        "title": "2 Days Before Announcement for Sound Meditation Experience",
-        "description": "Compose a message to announce the event.",
-        "details": "Include URL for registration and event details.",
-        "dueDate": "2026-11-22",
-        "dueTime": "12:00",
-        "status": "todo"
-      },
-      {
-        "id": "sound-personalinvitation",
-        "title": "Personal Invitation for Sound Meditation Experience",
-        "description": "Send a personal invitation to each attendee.",
-        "details": "Include URL for registration and event details.",
-        "dueDate": "2026-11-18",
-        "dueTime": "12:00",
-        "status": "todo"
-      },
-      {
-        "id": "sound-personalmessage",
-        "title": "Personal Message for Sound Meditation Experience",
+        "key": "personalMessage",
+        "daysBefore": 1,
+        "title": "Send personal messages for {{eventName}}",
         "description": "Send a personal message to each attendee.",
         "details": "Include the address and event details.",
-        "dueDate": "2026-11-23",
-        "dueTime": "12:00",
-        "status": "todo"
-      },
-      {
-        "id": "sound-postevent",
-        "title": "Post-Event Message for Sound Meditation Experience",
-        "description": "Compose a personalized message for each participant.",
-        "details": "Include URL for registration and event details.",
-        "dueDate": "2026-11-25",
-        "dueTime": "12:00",
-        "status": "todo"
+        "dueTime": "12:00"
       }
     ]
   },

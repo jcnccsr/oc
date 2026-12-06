@@ -61,7 +61,7 @@
       {
         "key": "personalReminder",
         "label": "Personal Message",
-        "defaultMessage": "Thank you for registering!\n\nWe look forward to welcoming you to our {{name}} at the Natural History Museum Abu Dhabi."
+        "defaultMessage": "Thank you for registering! We look forward to welcoming you to {{name}}."
       }
     ],
     "titleIcons": [
@@ -112,12 +112,12 @@
       },
       {
         "label": "You're invited",
-        "value": "Hi ,",
+        "value": "Hi,",
         "defaultFor": "invitation"
       },
       {
         "label": "A note for you",
-        "value": "Hello ,",
+        "value": "Hello,",
         "defaultFor": "personalReminder"
       }
     ],
@@ -140,43 +140,114 @@
       "{{name}}",
       "📅 {{date}}",
       "🕔 {{time}}",
-      "📍 {{location}}"
+      "📍 {{location}}",
+      "{{map}}"
     ],
     "reservationPrompt": "🔗 Reserve your spot here:",
     "defaultSignature": "From Open Circle"
   },
-  "eventTypes": {
-    "beingOneWithEverything": {
-      "label": "Being One With Everything",
-      "messages": {
-        "announcement10": {
-          "title": "✨ {{name}}",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Our {{name}} is coming up in 10 days. We'd love to have you join us.",
-          "signature": "From {{facilitator}}"
+  "events": [
+    {
+      "title": "Radiance In Transition",
+      "date": "2026-12-12",
+      "location": "Studio",
+      "time": "10:15 AM",
+      "link": "radiance-in-transition",
+      "facilitator": "Nancy",
+      "tasks": [
+        {
+          "template": "announcement10",
+          "title": "Prepare the event announcement for {{eventTitle}}",
+          "details": "Create an announcement and short video; share on WhatsApp groups and Instagram story.",
+          "status": "todo"
         },
-        "announcement2": {
-          "title": "🔔 A little reminder",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Our {{name}} is happening this {{weekday}}.",
-          "signature": "From {{facilitator}}"
+        {
+          "template": "announcement2",
+          "title": "Prepare a 2-day reminder for {{eventTitle}}",
+          "details": "Compose a reminder and include the URL for registration and event details.",
+          "status": "todo"
         },
-        "invitation": {
-          "title": "Hi,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "We'd love to invite you to {{name}}.",
-          "signature": "From {{facilitator}}"
+        {
+          "template": "personalInvitation",
+          "title": "Send personal invitations for {{eventTitle}}",
+          "details": "Compose a personalized invitation for each person.",
+          "status": "todo"
         },
-        "personalReminder": {
-          "title": "Hello,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Thank you for registering! We look forward to welcoming you to {{name}}.",
-          "signature": "From {{facilitator}}"
+        {
+          "template": "personalMessage",
+          "title": "Send personal messages for {{eventTitle}}",
+          "details": "Send a personal message to each registered attendee.",
+          "status": "todo"
         }
-      }
+      ]
     },
-    "nhmadMorningYoga": {
-      "label": "NHMAD: Morning Yoga Flow",
+    {
+      "title": "New Moon Gathering: Conscious Movement & Dance",
+      "date": "2026-12-12",
+      "location": "Studio",
+      "time": "6:00 PM",
+      "link": "new-moon-gathering",
+      "facilitator": "Saoussan",
+      "tasks": [
+        {
+          "template": "announcement10",
+          "title": "Prepare the event announcement for {{eventTitle}}",
+          "details": "Create an announcement and short video; share on WhatsApp groups and Instagram story.",
+          "status": "todo"
+        },
+        {
+          "template": "announcement2",
+          "title": "Prepare a 2-day reminder for {{eventTitle}}",
+          "details": "Compose a reminder and include the URL for registration and event details.",
+          "status": "todo"
+        },
+        {
+          "template": "personalInvitation",
+          "title": "Send personal invitations for {{eventTitle}}",
+          "details": "Compose a personalized invitation for each person.",
+          "status": "todo"
+        },
+        {
+          "template": "personalMessage",
+          "title": "Send personal messages for {{eventTitle}}",
+          "details": "Send a personal message to each registered attendee.",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "title": "Mindful Museum: Yoga Beneath the Dinosaurs",
+      "date": "2026-12-14",
+      "location": "NHMAD",
+      "time": "7:00 PM",
+      "link": "mindful-museum-yoga-beneath-the-dinosaurs-mixed",
+      "facilitator": "Sundar",
+      "tasks": [
+        {
+          "template": "announcement10",
+          "title": "Prepare the event announcement for {{eventTitle}}",
+          "details": "Create an announcement and short video; share on WhatsApp groups and Instagram story.",
+          "status": "todo"
+        },
+        {
+          "template": "announcement2",
+          "title": "Prepare a 2-day reminder for {{eventTitle}}",
+          "details": "Compose a reminder and include the URL for registration and event details.",
+          "status": "todo"
+        },
+        {
+          "template": "personalInvitation",
+          "title": "Send personal invitations for {{eventTitle}}",
+          "details": "Compose a personalized invitation for each person.",
+          "status": "todo"
+        },
+        {
+          "template": "personalMessage",
+          "title": "Send personal messages for {{eventTitle}}",
+          "details": "Send a personal message to each registered attendee.",
+          "status": "todo"
+        }
+      ],
       "messages": {
         "announcement10": {
           "title": "✨ {{name}}",
@@ -188,12 +259,6 @@
           "title": "🔔 A little reminder",
           "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
           "additionalMessage": "Our {{name}} is happening this {{weekday}}.\n\n🎟️ Registration required + ⚠️ valid same-day museum admission ticket.",
-          "signature": "From {{facilitator}}"
-        },
-        "invitation": {
-          "title": "Hi,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "We'd love to invite you to {{name}}.",
           "signature": "From {{facilitator}}"
         },
         "personalReminder": {
@@ -204,8 +269,39 @@
         }
       }
     },
-    "nhmadSoundHealing": {
-      "label": "NHMAD: Sound Healing",
+    {
+      "title": "Mindful Museum: Sound Meditation Experience",
+      "date": "2026-12-22",
+      "location": "NHMAD",
+      "time": "7:00 PM",
+      "link": "sound-meditation-experience",
+      "facilitator": "Elena",
+      "tasks": [
+        {
+          "template": "announcement10",
+          "title": "Prepare the event announcement for {{eventTitle}}",
+          "details": "Create an announcement and short video; share on WhatsApp groups and Instagram story.",
+          "status": "todo"
+        },
+        {
+          "template": "announcement2",
+          "title": "Prepare a 2-day reminder for {{eventTitle}}",
+          "details": "Compose a reminder and include the URL for registration and event details.",
+          "status": "todo"
+        },
+        {
+          "template": "personalInvitation",
+          "title": "Send personal invitations for {{eventTitle}}",
+          "details": "Compose a personalized invitation for each person.",
+          "status": "todo"
+        },
+        {
+          "template": "personalMessage",
+          "title": "Send personal messages for {{eventTitle}}",
+          "details": "Send a personal message to each registered attendee.",
+          "status": "todo"
+        }
+      ],
       "messages": {
         "announcement10": {
           "title": "✨ {{name}}",
@@ -217,12 +313,6 @@
           "title": "🔔 A little reminder",
           "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
           "additionalMessage": "Our {{name}} is happening this {{weekday}}.\n\n🎟️ Registration required + ⚠️ valid same-day museum admission ticket.",
-          "signature": "From {{facilitator}}"
-        },
-        "invitation": {
-          "title": "Hi,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "We'd love to invite you to {{name}}.",
           "signature": "From {{facilitator}}"
         },
         "personalReminder": {
@@ -245,177 +335,73 @@
         }
       }
     },
-    "retreat": {
-      "label": "Retreat",
-      "messages": {
-        "announcement10": {
-          "title": "✨ {{name}}",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Our {{name}} is coming up in 10 days. We'd love to have you join us.",
-          "signature": "From {{facilitator}}"
-        },
-        "announcement2": {
-          "title": "🔔 A little reminder",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Our {{name}} is happening this {{weekday}}.",
-          "signature": "From {{facilitator}}"
-        },
-        "invitation": {
-          "title": "Hi,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "We'd love to invite you to {{name}}.",
-          "signature": "From {{facilitator}}"
-        },
-        "personalReminder": {
-          "title": "Hello,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Thank you for registering! We look forward to welcoming you to {{name}}.",
-          "signature": "From {{facilitator}}"
-        }
-      }
-    },
-    "cacaoCeremony": {
-      "label": "Full Moon Cacao Ceremony",
-      "messages": {
-        "announcement10": {
-          "title": "✨ {{name}}",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Our {{name}} is coming up in 10 days. We'd love to have you join us.",
-          "signature": "From {{facilitator}}"
-        },
-        "announcement2": {
-          "title": "🔔 A little reminder",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Our {{name}} is happening this {{weekday}}.",
-          "signature": "From {{facilitator}}"
-        },
-        "invitation": {
-          "title": "Hi,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "We'd love to invite you to {{name}}.",
-          "signature": "From {{facilitator}}"
-        },
-        "personalReminder": {
-          "title": "Hello,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Thank you for registering! We look forward to welcoming you to {{name}}.",
-          "signature": "From {{facilitator}}"
-        }
-      }
-    },
-    "soundHealing": {
-      "label": "Sound Healing",
-      "messages": {
-        "announcement10": {
-          "title": "✨ {{name}}",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Our {{name}} is coming up in 10 days. We'd love to have you join us.",
-          "signature": "From {{facilitator}}"
-        },
-        "announcement2": {
-          "title": "🔔 A little reminder",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Our {{name}} is happening this {{weekday}}.",
-          "signature": "From {{facilitator}}"
-        },
-        "invitation": {
-          "title": "Hi,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "We'd love to invite you to {{name}}.",
-          "signature": "From {{facilitator}}"
-        },
-        "personalReminder": {
-          "title": "Hello,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Thank you for registering! We look forward to welcoming you to {{name}}.",
-          "signature": "From {{facilitator}}"
-        }
-      }
-    },
-    "generalEvent": {
-      "label": "General Event",
-      "messages": {
-        "announcement10": {
-          "title": "✨ {{name}}",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Our {{name}} is coming up in 10 days. We'd love to have you join us.",
-          "signature": "From {{facilitator}}"
-        },
-        "announcement2": {
-          "title": "🔔 A little reminder",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Our {{name}} is happening this {{weekday}}.",
-          "signature": "From {{facilitator}}"
-        },
-        "invitation": {
-          "title": "Hi,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "We'd love to invite you to {{name}}.",
-          "signature": "From {{facilitator}}"
-        },
-        "personalReminder": {
-          "title": "Hello,",
-          "details": "{{name}}\n📅 {{date}}\n🕔 {{time}}\n📍 {{location}}\n{{map}}",
-          "additionalMessage": "Thank you for registering! We look forward to welcoming you to {{name}}.",
-          "signature": "From {{facilitator}}"
-        }
-      }
-    }
-  },
-  "events": [
     {
-      "name": "Radiance In Transition",
-      "date": "2026-12-12",
-      "location": "Studio",
-      "time": "10:15 AM",
-      "link": "radiance-in-transition",
-      "facilitator": "Nancy",
-      "eventType": "generalEvent"
-    },
-    {
-      "name": "New Moon Gathering: Conscious Movement & Dance",
-      "date": "2026-12-12",
-      "location": "Studio",
-      "time": "6:00 PM",
-      "link": "new-moon-gathering",
-      "facilitator": "Saoussan",
-      "eventType": "generalEvent"
-    },
-    {
-      "name": "Mindful Museum: Yoga Beneath the Dinosaurs",
-      "date": "2026-12-14",
-      "location": "NHMAD",
-      "time": "7:00 PM",
-      "link": "mindful-museum-yoga-beneath-the-dinosaurs-mixed",
-      "facilitator": "Sundar",
-      "eventType": "nhmadMorningYoga"
-    },
-    {
-      "name": "Mindful Museum: Sound Meditation Experience",
-      "date": "2026-12-22",
-      "location": "NHMAD",
-      "time": "7:00 PM",
-      "link": "sound-meditation-experience",
-      "facilitator": "Elena",
-      "eventType": "nhmadSoundHealing"
-    },
-    {
-      "name": "Full Moon Cacao Ceremony",
+      "title": "Full Moon Cacao Ceremony",
       "date": "2026-12-26",
       "location": "Studio",
       "time": "7:00 PM",
       "link": "full-moon-cacao-ceremony",
       "facilitator": "Sundar",
-      "eventType": "cacaoCeremony"
+      "tasks": [
+        {
+          "template": "announcement10",
+          "title": "Prepare the event announcement for {{eventTitle}}",
+          "details": "Create an announcement and short video; share on WhatsApp groups and Instagram story.",
+          "status": "todo"
+        },
+        {
+          "template": "announcement2",
+          "title": "Prepare a 2-day reminder for {{eventTitle}}",
+          "details": "Compose a reminder and include the URL for registration and event details.",
+          "status": "todo"
+        },
+        {
+          "template": "personalInvitation",
+          "title": "Send personal invitations for {{eventTitle}}",
+          "details": "Compose a personalized invitation for each person.",
+          "status": "todo"
+        },
+        {
+          "template": "personalMessage",
+          "title": "Send personal messages for {{eventTitle}}",
+          "details": "Send a personal message to each registered attendee.",
+          "status": "todo"
+        }
+      ]
     },
     {
-      "name": "Conscious New Year's Eve in the Desert",
+      "title": "Conscious New Year's Eve in the Desert",
       "date": "2026-12-31",
       "location": "Studio",
       "time": "7:00 PM",
       "link": "conscious-new-years-eve-in-the-desert",
       "facilitator": "Sundar",
-      "eventType": "generalEvent"
+      "tasks": [
+        {
+          "template": "announcement10",
+          "title": "Prepare the event announcement for {{eventTitle}}",
+          "details": "Create an announcement and short video; share on WhatsApp groups and Instagram story.",
+          "status": "todo"
+        },
+        {
+          "template": "announcement2",
+          "title": "Prepare a 2-day reminder for {{eventTitle}}",
+          "details": "Compose a reminder and include the URL for registration and event details.",
+          "status": "todo"
+        },
+        {
+          "template": "personalInvitation",
+          "title": "Send personal invitations for {{eventTitle}}",
+          "details": "Compose a personalized invitation for each person.",
+          "status": "todo"
+        },
+        {
+          "template": "personalMessage",
+          "title": "Send personal messages for {{eventTitle}}",
+          "details": "Send a personal message to each registered attendee.",
+          "status": "todo"
+        }
+      ]
     }
   ],
   "retreats": [],
@@ -437,8 +423,8 @@
     "taskTemplates": [
       {
         "key": "announcement10",
-        "daysBefore": 10,
-        "title": "Prepare a 10-day announcement for {{eventName}}",
+        "daysBeforeOptions": [10, 9, 8, 7, 6, 5],
+        "title": "Prepare the event announcement for {{eventTitle}}",
         "description": "Create an announcement and short video.",
         "details": "Share on WhatsApp groups and Instagram story.",
         "dueTime": "12:00"
@@ -446,15 +432,15 @@
       {
         "key": "announcement2",
         "daysBefore": 2,
-        "title": "Prepare a 2-day reminder for {{eventName}}",
+        "title": "Prepare a 2-day reminder for {{eventTitle}}",
         "description": "Compose a message to remind people about the event.",
         "details": "Include the URL for registration and event details.",
         "dueTime": "12:00"
       },
       {
         "key": "personalInvitation",
-        "daysBefore": 9,
-        "title": "Send personal invitations for {{eventName}}",
+        "daysBeforeOptions": [10, 9, 8, 7, 6, 5],
+        "title": "Send personal invitations for {{eventTitle}}",
         "description": "Compose a personalized invitation for each person.",
         "details": "Include the URL for registration and event details.",
         "dueTime": "12:00"
@@ -462,7 +448,7 @@
       {
         "key": "personalMessage",
         "daysBefore": 1,
-        "title": "Send personal messages for {{eventName}}",
+        "title": "Send personal messages for {{eventTitle}}",
         "description": "Send a personal message to each attendee.",
         "details": "Include the address and event details.",
         "dueTime": "12:00"

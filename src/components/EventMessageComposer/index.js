@@ -62,14 +62,14 @@ export default function EventMessageComposer({ event, availableMessages }) {
 
   return (
     <>
-      <span className={styles.messageButtons} aria-label={`Create messages for ${event.name}`}>
+      <span className={styles.messageButtons} aria-label={`Create messages for ${event.title}`}>
         {availableMessages.map((type) => (
           <button
             className={styles.messageButton}
             key={type.key}
             type="button"
             onClick={() => openComposer(type)}
-            aria-label={`Edit ${type.label} for ${event.name}`}
+            aria-label={`Edit ${type.label} for ${event.title}`}
             title={`Edit ${type.label}`}
           >
             <Image src={messageIcons[type.key]} alt="" width={32} height={32} />

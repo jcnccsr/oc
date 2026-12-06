@@ -3,8 +3,8 @@ import contents from "@/data/contents.json";
 const calendar = contents.calendar;
 export const messageTypes = calendar.messageTypes;
 export const titleIcons = calendar.titleIcons;
-export const titleOptions = calendar.titleOptions;
-export const locationOptions = calendar.locations;
+const titleOptions = calendar.titleOptions;
+const locationOptions = calendar.locations;
 
 function formatDateInput(date) {
   const year = date.getFullYear();
@@ -38,15 +38,6 @@ export function getEventHref(link, resourceType = "event") {
   return `${route}${path}`;
 }
 
-export function isValidEventDate(value) {
-  try {
-    getEventDate(value);
-    return true;
-  } catch {
-    return false;
-  }
-}
-
 function getFallbackTemplate(event, messageType) {
   const type = messageTypes.find((item) => item.key === messageType);
   if (!type) {
@@ -56,11 +47,6 @@ function getFallbackTemplate(event, messageType) {
   if (!titleOption) {
     throw new Error(`Missing default message title for: ${messageType}`);
   }
-  const locationType = Object.hasOwn(locationOptions, event.location)
-    ? event.location
-    : "custom";
-  const location = locationOptions[locationType];
-
   return {
     title: titleOption.value,
     details: calendar.messageDetails.join("\n"),
@@ -68,7 +54,6 @@ function getFallbackTemplate(event, messageType) {
     signature: event.facilitator
       ? `From ${event.facilitator}`
       : calendar.defaultSignature,
-    locationType,
   };
 }
 
@@ -82,11 +67,7 @@ export function generateEventMessage(messageType, event) {
     ? event.location
     : "custom";
   const location = locationOptions[locationType];
-  const eventType = event.eventType ? contents.eventTypes[event.eventType] : null;
-  if (event.eventType && !eventType) {
-    throw new Error(`Unknown event type: ${event.eventType}`);
-  }
-  const template = eventType?.messages?.[messageType]
+  const template = event.messages?.[messageType]
     ?? getFallbackTemplate(event, messageType);
   const formattedDate = new Intl.DateTimeFormat("en", {
     weekday: "long",
@@ -106,7 +87,7 @@ export function generateEventMessage(messageType, event) {
   const locationName = locationType === "custom" ? event.location : location.name;
   const eventHref = getEventHref(event.link, event.resourceType);
   const values = {
-    name: event.messageName ?? event.name,
+    name: event.title,
     date: formattedDate,
     shortDate: dateWithoutYear,
     monthDay,
@@ -141,8 +122,4 @@ export function generateEventMessage(messageType, event) {
   }
 
   return sections.join("\n\n");
-}
-
-export function getMessageDraft(event, messageType) {
-  return generateEventMessage(messageType, event);
 }

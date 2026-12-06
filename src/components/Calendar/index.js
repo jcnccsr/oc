@@ -121,7 +121,7 @@ function EventItem({ item }) {
       {isEvent ? (
         <>
           <a className={styles.eventName} href={getEventHref(event.link, event.resourceType)} target="_blank" rel="noreferrer">
-            {event.name}
+            {event.title}
           </a>
           <span>{event.time}</span>
           <span>{event.location}</span>
@@ -129,7 +129,7 @@ function EventItem({ item }) {
       ) : (
         <>
           <span className={styles.reminderLabel}>{reminderLabel}</span>
-          <span>{event.name}</span>
+          <span>{event.title}</span>
         </>
       )}
       <EventMessageComposer event={event} availableMessages={availableMessages} />
@@ -215,7 +215,7 @@ function CalendarMonth({
               >
                 <div className={styles.dayItems}>
                   {items.map((item, index) => (
-                    <EventItem item={item} key={`${item.event.name}-${item.kind}-${index}`} />
+                    <EventItem item={item} key={`${item.event.title}-${item.kind}-${index}`} />
                   ))}
                 </div>
                 {dayTasks.length > 0 ? (
@@ -262,7 +262,7 @@ export default function Calendar() {
     ...contents.events.map((event) => ({ ...event, resourceType: "event" })),
     ...contents.retreats.map((retreat) => ({ ...retreat, resourceType: "retreat" })),
   ];
-  const tasks = generatePlannerTasks(calendarEntries, taskTemplates);
+  const tasks = generatePlannerTasks(calendarEntries, taskTemplates, taskStatuses);
   const itemsByDate = getCalendarItems(calendarEntries);
   const tasksByDate = new Map();
   tasks.forEach((task) => {
